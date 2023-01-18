@@ -26,3 +26,9 @@ git commit
 ```
 git push origin aNewBranchName
 ```
+## Merge a custom branch to master
+```
+git checkout master
+git pull origin aNewBranchName
+git push origin master
+```

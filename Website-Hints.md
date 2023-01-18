@@ -7,17 +7,22 @@ Type 'cmd' in the command bar to open the Command Prompt.  Then you will have to
 # Git Hints
 
 ## Checkout a new branch
+```
 git checkout -b aNewBranchName
-
+```
 ## Add all modified files to staging
+```
 git add -u
-
+```
 ## Add specific file to staging
+```
 git add <filename>
-
+```
 ## Commit files
+```
 git commit
-
+```
 ## Push branch 
+```
 git push origin aNewBranchName
-
+```

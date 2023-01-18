@@ -26,7 +26,7 @@ git commit
 ```
 git push origin aBranchName
 ```
-## Merge a custom branch to master
+## Merge a custom branch to master and then publish master to the live website
 ```
 git checkout master
 git pull origin aBranchName

@@ -8,7 +8,7 @@ Type 'cmd' in the command bar to open the Command Prompt.  Then you will have to
 
 ## Checkout a new branch
 ```
-git checkout -b aNewBranchName
+git checkout -b aBranchName
 ```
 ## Add all modified files to staging
 ```
@@ -24,11 +24,11 @@ git commit
 ```
 ## Push branch 
 ```
-git push origin aNewBranchName
+git push origin aBranchName
 ```
 ## Merge a custom branch to master
 ```
 git checkout master
-git pull origin aNewBranchName
+git pull origin aBranchName
 git push origin master
 ```
